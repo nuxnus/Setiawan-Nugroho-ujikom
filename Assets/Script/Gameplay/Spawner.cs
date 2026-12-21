@@ -27,7 +27,6 @@ public class Spawner : MonoBehaviour
             {
                 StartCoroutine(SpawnAnimalRoutine(animal));
             }
-        
         }
     }
     

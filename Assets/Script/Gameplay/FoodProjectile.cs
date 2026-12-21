@@ -25,7 +25,7 @@ public class FoodProjectile : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Animal"))
+        if (other.tag == "Animal")
         {
             scoreManager.score++;
             Destroy(other.gameObject);
