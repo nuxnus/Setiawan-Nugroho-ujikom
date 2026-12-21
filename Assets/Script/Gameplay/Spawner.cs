@@ -30,17 +30,7 @@ public class Spawner : MonoBehaviour
         
         }
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        timer +=  Time.deltaTime;
-        if (timer > 3)
-        {
-            timer = 0;
-           
-        }
-    }
+    
     private IEnumerator SpawnAnimalRoutine(Animal animal) 
     {
         yield return new WaitForSeconds(spawnInterval);
