@@ -1,18 +1,13 @@
 using UnityEngine;
-
+using TMPro;
 public class ScoreManager : MonoBehaviour
 {
     public int score;
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
+    [SerializeField]
+    public TextMeshProUGUI scoreText;
     // Update is called once per frame
     void Update()
     {
-        
+        scoreText.text = ((int)score).ToString();
     }
 }

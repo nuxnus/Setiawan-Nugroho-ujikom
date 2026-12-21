@@ -1,10 +1,17 @@
+using System;
 using UnityEngine;
 
 public class FoodProjectile : MonoBehaviour
 {
     public float speed = 5;
     public float targetz = 15f;
-    
+
+    private ScoreManager  scoreManager;
+
+    public void Start()
+    {
+        scoreManager = GetComponent<ScoreManager>();
+    }
 
     // Update is called once per frame
     void Update()
@@ -18,8 +25,9 @@ public class FoodProjectile : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.tag == "Animal")
+        if (other.CompareTag("Animal"))
         {
+            scoreManager.score++;
             Destroy(other.gameObject);
             Destroy(gameObject);
         }
